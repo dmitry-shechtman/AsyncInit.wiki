@@ -1,3 +1,7 @@
+0. Install `Ditto.AsyncInit`:
+
+        Install-Package Ditto.AsyncInit
+
 1. Determine the types of the initialization arguments (if any), e.g. `IProgress<long>`.
 
 2. Derive from the corresponding `AsyncInitBase` or `CancelableAsyncInitBase` _(recommended)_, specifying your class as the first generic type argument:
