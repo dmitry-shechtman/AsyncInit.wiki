@@ -6,7 +6,7 @@ A generic implementation of the asynchronous factory pattern.
 How
 ----
 
-* [Basics](../Usage)
+* [Basics](Usage)
 
 Why
 ---
