@@ -6,27 +6,35 @@
 
 2. Derive from the corresponding `AsyncInitBase` or `CancelableAsyncInitBase` _(recommended)_, specifying your class as the first generic type argument:
 
-        class UniversalAnswerService : CancelableAsyncInitBase<UniversalService, IProgress<long>>
-        {
-            public int Answer { get; private set; }
-        }
+    ```csharp
+    class UniversalAnswerService : CancelableAsyncInitBase<UniversalService, IProgress<long>>
+    {
+        public int Answer { get; private set; }
+    }
+```
 
 3. Implement a private (or [internal](Silverlight)) parameterless constructor, passing `null` as parameter to `base`:
 
+    ```csharp
         private UniversalAnswerService()
             : base(null)
         {
         }
+```
 
 4. Override `InitAsync()`:
 
+    ```csharp
         protected override async Task InitAsync(IProgress<long> progress, CancellationToken cancellationToken)
         {
             await Task.Delay(TimeSpan.FromDays(7500000 * 365.25), cancellationToken);
             Answer = 42;
         }
+```
 
 **Done!** Your class may now be consumed asynchronously:
 
-    var service = await UniversalAnswerService.Create(progress, cancellationToken);
-    var answer = service.Answer;
+```csharp
+var service = await UniversalAnswerService.Create(progress, cancellationToken);
+var answer = service.Answer;
+```
