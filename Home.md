@@ -7,6 +7,7 @@ How
 ----
 
 * [Basics](Usage)
+* [Silverlight](Siverlight)
 
 Why
 ---
