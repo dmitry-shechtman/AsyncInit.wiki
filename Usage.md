@@ -11,7 +11,7 @@
             public int Answer { get; private set; }
         }
 
-3. Implement a private parameterless constructor, passing `null` as parameter to `base`:
+3. Implement a private (or [internal](Silverlight)) parameterless constructor, passing `null` as parameter to `base`:
 
         private UniversalAnswerService()
             : base(null)
