@@ -1,6 +1,8 @@
 0. Install `Ditto.AsyncInit`:
 
-        Install-Package Ditto.AsyncInit
+    ```powershell
+    Install-Package Ditto.AsyncInit
+```
 
 1. Determine the types of the initialization arguments (if any), e.g. `IProgress<long>`.
 
