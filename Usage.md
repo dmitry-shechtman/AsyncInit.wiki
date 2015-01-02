@@ -35,6 +35,6 @@
 **Done!** Your class may now be consumed asynchronously:
 
 ```csharp
-var service = await UniversalAnswerService.Create(progress, cancellationToken);
+var service = await UniversalAnswerService.CreateAsync(progress, cancellationToken);
 var answer = service.Answer;
 ```
