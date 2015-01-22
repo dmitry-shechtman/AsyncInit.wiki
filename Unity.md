@@ -47,3 +47,8 @@
     var service = await container.ResolveAsync<IUniversalAnswerService>(cancellationToken);
     var answer = service.Answer;
 ```
+
+**Note:** When targeting Windows Phone 8.1 (WinRT) use the following command for installing:
+```powershell
+Install-Package Ditto.AsyncInit.Unity -Pre
+```
