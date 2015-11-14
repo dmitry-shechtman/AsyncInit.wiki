@@ -3,7 +3,7 @@
 3. Build bin in Release.
 4. Check connection.
 5. Build doc with 0 warnings (TODO Add build step).
-6. cd LIBRARY\NuGet
+6. cd LIBRARY\\NuGet
 7. .\\nuget pack -BasePath ..\\.. -Verbosity detailed
 8. .\\nuget push LIBRARY.X.Y.Z.nupkg
 9. cd ..\\asyncinit.github.io\\LIBRARY
