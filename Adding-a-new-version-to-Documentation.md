@@ -12,4 +12,5 @@
 13. Move to the top.
 14. Add to Version History.
 15. Update current version in Welcome.
-16. Build and examine visually.
+16. Update the help file version.
+17. Build with 0 warnings and examine visually.
