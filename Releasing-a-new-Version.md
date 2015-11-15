@@ -7,5 +7,4 @@
 6. cd LIBRARY\\NuGet (TODO Add build step)
 7. .\\nuget pack -BasePath ..\\.. -Verbosity detailed
 8. .\\nuget push LIBRARY.X.Y.Z.nupkg
-9. cd ..\\asyncinit.github.io\\LIBRARY
-10. [Publish the Documentation](Publishing the documentation).
+9. [Publish the Documentation](Publishing the documentation).
