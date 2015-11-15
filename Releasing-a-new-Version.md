@@ -1,3 +1,4 @@
+0. Make sure the assembly version is updated.
 1. Make sure the version is [documented](Adding a new version to Documentation) with the right date and changelist.
 2. Make sure the nuspec has the right version, release notes, and dependency versions.
 3. Build bin in Release.
