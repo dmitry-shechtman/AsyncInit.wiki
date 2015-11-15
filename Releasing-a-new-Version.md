@@ -1,5 +1,5 @@
 1. Make sure the version is [documented](Adding a new version to Documentation) with the right date and changelist.
-2. Make sure the nuspec has the right version and release notes.
+2. Make sure the nuspec has the right version, release notes, and dependency versions.
 3. Build bin in Release.
 4. Check connection.
 5. Build doc with 0 warnings (TODO Add build step).
